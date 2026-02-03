@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+  <link href="assets/images/favicon.png" rel="icon">
+  <title>Trabalho Interdisciplinar - Documentação</title>
+  <meta name="description" content="Documentação do projeto da disciplina de Trabalho Interdisciplinar">
+  <meta name="author" content="Rommel Carneiro (WebTech)">
+
+  <!-- Stylesheet ========================= -->
+  <link rel="stylesheet" type="text/css" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="assets/vendor/font-awesome/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="assets/vendor/magnific-popup/magnific-popup.min.css">
+  <link rel="stylesheet" type="text/css" href="assets/vendor/highlight.js/styles/github.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" type="text/css" href="assets/css/stylesheet.css">
+</head>
+
+<body data-spy="scroll" data-target=".idocs-navigation" data-offset="125">
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="lds-ellipsis">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <!-- Document Wrapper  =============================== -->
+  <div id="main-wrapper">
+
+    <!-- Header  ============================ -->
+    <header id="header" class="sticky-top">
+      <!-- Navbar -->
+      <nav class="primary-menu navbar navbar-expand-lg navbar-dropdown-dark">
+        <div class="container-fluid">
+          <!-- Sidebar Toggler -->
+          <button type="button" id="sidebarCollapse" class="navbar-toggler d-block d-md-none"><span></span><span
+              class="w-75"></span><span class="w-50"></span></button>
+
+          <!-- Logo -->
+          <a class="logo ml-md-3" href="index.html" title="iDocs Template"> <img src="assets/images/logo.png"
+              alt="iDocs Template"> </a>
+          <span class="text-2 ml-2"></span>
+          <!-- Logo End -->
+        </div>
+      </nav>
+    </header>
+    <!-- Header End -->
+
+    <!-- Content ============================ -->
+    <main id="content">
+
+      <!-- Sidebar Navigation	============================ -->
+      <div class="idocs-navigation bg-light">
+        <ul class="nav flex-column ">
+          <li class="nav-item"><a class="nav-link active" href="#ti_intro">Introdução</a> </li>
+          <li class="nav-item"><a class="nav-link" href="#ti_contexto">Contexto</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ti_concepcao">Concepção</a>
+            <ul class="nav flex-column">
+              <li class="nav-item"><a class="nav-link" href="#ti_processo_dt">Design Thinking</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_especificacoes">Especificações</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_projeto_interfaces">Projeto de Interfaces</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#ti_metodologia">Metodologia</a>
+            <ul class="nav flex-column">
+              <li class="nav-item"><a class="nav-link" href="#ti_ferramentas">Ferramentas</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_gestao_projeto">Gestao do Projeto</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_controle_versao">Controle de Versão</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#ti_solucao">Solução</a>
+            <ul class="nav flex-column">
+              <li class="nav-item"><a class="nav-link" href="#ti_video">Vídeo do Projeto</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_funcionalidades">Funcionalidades</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_estruturas_dados">Estruturas de Dados</a></li>
+              <li class="nav-item"><a class="nav-link" href="#ti_modulos_apis">Módulos e APIs</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#ti_faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ti_referencias">Referências</a></li>
+        </ul>
+      </div>
+
+      <!-- Docs Content ============================ -->
+      <div class="idocs-content">
+        <div class="container">
+
+          <!-- Introdução ============================ -->
+          <section id="ti_intro">
+            <h2>Introdução</h2>
+            <p class="lead">Informações básicas do projeto como nome e membros da equipe.</p>
+            <section id="ti_intro_info">
+              <h4>Informações Gerais</h4>
+              <div class="row">
+                <div class="col-12">
+                  <ul class="list-unstyled">
+                    <li><strong>Projeto:</strong> Finance </li>
+                    <li><strong>Repositório GitHub:</strong> <a href="https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2024-1-ti1-0385200-finance"> Trabalho interdiciplinar Finance</a>
+                    </li>
+                    <li><strong>Membros da equipe:</strong>
+                      <ul>
+                        <li><a href="https://github.com/Comebackk">Arthur Almeida Scalioni Salles</a></li>
+                        <li><a href="https://github.com/ALuiz19">Arthur Luiz Alves Soares</a></li>
+                        <li><a href="https://github.com/lucasdsp0">Lucas de Souza Pereira</a></li>
+                        <li><a href="https://github.com/GastonZinhow">Matheus Gaston Viana Silveira</a></li>
+
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+          </section>
+          <hr class="divider">
+
+          <!-- Contexto ============================ -->
+          <section id="ti_contexto">
+            <h2>Contexto</h2>
+            <p class="lead">Detalhes sobre o espaço de problema, justificativas e os objetivos do projeto.</p>
+            <section>
+              <h5>Problema</h5>
+              <p>O problema está na falta de controle financeiro pessoal, que decorre da escassa educação financeira e da ausência de ferramentas eficazes para gerenciar as finanças. Muitas pessoas têm dificuldades em entender e monitorar seus gastos, resultando em um ciclo de endividamento contínuo e falta de economias para emergências ou objetivos futuros.</p>
+              <p>Essa falta de controle financeiro também impacta negativamente a qualidade de vida, causando estresse, ansiedade e instabilidade financeira. Sem uma compreensão clara de suas finanças e sem as ferramentas adequadas para gerenciá-las, as pessoas ficam mais vulneráveis a situações de emergência financeira e têm dificuldade em alcançar seus objetivos de longo prazo, como comprar uma casa, fazer uma viagem ou se aposentar com tranquilidade. Portanto, é necessário uma abordagem ampla para capacitar as pessoas a tomarem controle de suas finanças, interromperem o ciclo de endividamento e alcançarem uma maior estabilidade financeira e bem-estar.</p>
+              <p>Este website será utilizado em um contexto em que as pessoas buscam uma solução prática e eficaz para gerenciar suas finanças pessoais de forma mais consciente e organizada. Os usuários provavelmente enfrentam desafios relacionados ao controle de gastos, acompanhamento de receitas e despesas, e deseja alcançar maior segurança financeira e estabilidade em suas vidas. Eles podem estar buscando uma ferramenta acessível e fácil de usar que os ajude a criar e acompanhar orçamentos, identificar áreas de economia, e entender melhor seus hábitos de consumo para fazer escolhas financeiras mais informadas. Além disso, os usuários podem estar interessados em aprender mais sobre educação financeira, investimentos e estratégias para alcançar seus objetivos financeiros de longo prazo.</p>
+            </section>
+
+            <section>
+              <h5>Objetivos</h5>
+              <p><strong>Objetivo:</strong></p> 
+              <p>Desenvolver um site para controle financeiro pessoal com o objetivo de capacitar os usuários a alcançar segurança financeira e realizar seus sonhos, fornecendo ferramentas de gestão financeira e recursos educacionais.</p>
+              <p><strong>Objetivos Específicos:</strong></p>
+              <p>Criar uma plataforma intuitiva e acessível que permita aos usuários acompanhar suas finanças, criar orçamentos personalizados e visualizar seu progresso em direção aos seus objetivos financeiros. Fornecer conteúdo educacional relevante, incluindo dicas de economia, investimento e gestão de dívidas, para capacitar os usuários a tomar decisões financeiras mais informadas e eficazes.</p>
+            </section>
+
+            <section>
+              <h5>Justificativa</h5>
+              <p>A criação de um sistema de controle de finanças é motivada pela necessidade de organização financeira, prevenção de gastos desnecessários, planejamento e orçamento. Esse sistema facilita a tomada de decisões informadas, análise de dados e identificação de padrões financeiros.Para indivíduos, promove educação financeira e disciplina. 
+
+                Os objetivos específicos do sistema incluem facilidade de uso, customização, segurança de dados, integração com outras ferramentas e funcionalidades avançadas, visando atender às diversas necessidades dos usuários e proporcionar uma gestão financeira eficaz.
+                </p>
+            </section>
+
+            <section>
+              <h5>Público-alvo</h5>
+              <p>O website será utilizado por pessoas de diferentes faixas etárias e origens socioeconômicas que compartilham o desejo de melhorar sua saúde financeira e alcançar uma maior estabilidade e segurança em suas vidas.</p>
+            </section>
+
+          </section>
+          <hr class="divider">
+
+          <!-- Concepção ============================ -->
+          <section id="ti_concepcao">
+            <h2>Concepção (Design Thinking)</h2>
+            <p class="lead">Detalhes do processo de discovery do projeto.</p>
+
+            <section id="ti_processo_dt">
+              <h4>Processo de Design Thinking</h4>
+              <p>O arquivo que se segue apresenta o resultado desse processo.</p>
+              <object data="assets/files/Design THINKING.pdf" type="application/pdf" width="100%" height="500px">
+                <p>Não foi possível apresentar o arquivo PDF. Faça o download e abra no seu computador: <a href="/assets/files/Design THINKING.pdf">Download</a></p>
+              </object>
+            </section>
+
+            <section id="ti_especificacoes">
+              <h4>Especificações do Projeto</h4>
+              <p>Documentação das especificações do projeto.</p>
+              <section>
+                <h5>Histórias de Usuários</h5>
+                <p>Com base na análise das personas foram identificadas as seguintes histórias de usuários:</p>
+                <table class="table">
+                  <thead>
+                      <tr>
+                          <th scope="col">EU COMO...<code>PERSONA</code></th>
+                          <th scope="col">QUERO/PRECISO...<code>FUNCIONALIDADE</code></th>
+                          <th scope="col">PARA...<code>MOTIVO/VALOR</code></th>
+                      </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                          <th scope="row">Usuário do sistema</th>
+                          <td>Registrar minhas despesas</td>
+                          <td>Ter maior controle dos meus gastos e saber onde preciso economizar</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">Usuário do sistema</th>
+                          <td>Consultar dicas de investimentos</td>
+                          <td>Conseguir aumentar minha renda e ter maior estabilidade financeira</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">Usuário do sistema</th>
+                          <td>Adicionar os dados dos meus cartões</td>
+                          <td>Controlar quanto estou gastando em cada e conseguir visualizar em um só local as suas informações</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Usuário do sistema</th>
+                        <td>Registrar meus ganhos e entradas</td>
+                        <td>Ter controle do quanto estou recebendo e com isso ter controle do quanto posso gastar</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </section>
+
+              <section>
+                <h5>Requisitos</h5>
+                <p>As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto.</p>
+                <p><strong>Requisitos Funcionais</strong></p>
+                <table class="table">
+                  <thead>
+                      <tr>
+                          <th scope="col">ID</th>
+                          <th scope="col">Descrição do Requisito</th>
+                          <th scope="col">Prioridade</th>
+                      </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                        <th scope="row">RF-001</th>
+                        <td>Cadastrar usuários</td>
+                        <td>ALTA</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">RF-002</th>
+                        <td>Validar cadastro</td>
+                        <td>ALTA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RF-003</th>
+                          <td>Permitir que o usuário cadastre seus gastos e receitas</td>
+                          <td>ALTA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RF-004</th>
+                          <td>Emitir um relatório com todos os gastos e receitas em um periodo selecionado</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RF-005</th>
+                          <td>Permitir que o usuário cadastre os dados do seus cartões para controle de suas contas</td>
+                          <td>ALTA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RF-006</th>
+                          <td>Definir metas e objetivos relacionados a redução de despesas e aumento de ganhos</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">RF-007</th>
+                        <td>Exibir tabelas e gráficos para maior ilustração dos gastos do usuário</td>
+                        <td>ALTA</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">RF-008</th>
+                        <td>Mostrar dicas de investimento e formas de aplicar o capital de forma mais segura</td>
+                        <td>ALTA</td>
+                      </tr>
+                  </tbody>
+                </table>
+
+                <p><strong>Requisitos Não-Funcionais</strong></p>
+                <table class="table">
+                  <thead>
+                      <tr>
+                          <th scope="col">ID</th>
+                          <th scope="col">Descrição do Requisito</th>
+                          <th scope="col">Prioridade</th>
+                      </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                          <th scope="row">RNF-001</th>
+                          <td>O site deve ter bom desempenha e realizar as suas transições no máximo 3s</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RNF-002</th>
+                          <td>Os dados sensíveis dos usuários devem estar criptografados para maior segurança</td>
+                          <td>ALTA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RNF-003</th>
+                          <td>O sistema deve ser de fácil manutenbilidade</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RNF-004</th>
+                          <td>O site deve ser responsível, podendo ser utilizado em diversos dispositivos</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                      <tr>
+                          <th scope="row">RNF-005</th>
+                          <td>Deve ser de fácil utilização, aumentando a quantidade de usuários que podem utilziar o sistema</td>
+                          <td>MÉDIA</td>
+                      </tr>
+                  </tbody>
+                </table>
+              </section>
+            </section>
+
+            <section id="ti_projeto_interfaces">
+              <h4>Projeto de Interface</h4>
+              <p>Artefatos relacionados com a interface e a interacão do usuário na proposta de solução.
+              </p>
+              <section>
+                <h5>User/Screen Flow e Protótipo interativo</h5>
+                <p>Artefatos relacionados com a interface e a interacão do usuário na solução proposta.</p>
+                
+                <img src="./assets/images/userflow.jpg" alt="">
+                <p>Prototipo interativo:</p>
+                <a href="https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=dIPAKvm7AuY63efD-1">https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=dIPAKvm7AuY63efD-1</a>
+              </section>
+
+              <section>
+                <h5>Wireframes</h5>
+                <p>Protótipo de telas do sistema em baixa fidelidade (rascunhos).</p>
+                <div class="alert alert-warning collapse" role="alert" id="collapseWireframes">
+                  <p>Os Wireframes são protótipos das telas da aplicação usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante ao layout de elementos fundamentais na interface. <img  class="img-fluid" src="assets/images/exemplo-wireframe.png" alt="Exemplo de wireframe"></p>
+                </div>
+                <p>Wireframe</p>
+                <a href="https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=dIPAKvm7AuY63efD-1">https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=dIPAKvm7AuY63efD-1</a>
+              </section>
+
+            </section>
+          </section>
+
+          <hr class="divider">
+
+          <!-- Metodologia ============================ -->
+          <section id="ti_metodologia">
+            <h2>Metodologia</h2>
+            <p class="lead">Detalhes sobre a organização do grupo e o ferramental empregado.</p>
+            <section>
+              <h4 id="ti_ferramentas">Ferramentas</h4>
+              <p>Relação de ferramentas empregadas pelo grupo durante o projeto.</p>
+              <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">Ambiente</th>
+                        <th scope="col">Plataforma</th>
+                        <th scope="col">Link de Acesso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                        <td>Repositório de código</td>
+                        <td>GitHub</td>
+                        <td><a href="https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2024-1-ti1-0385200-finance">https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2024-1-ti1-0385200-finance</a></td>
+                    </tr>
+                    <tr>
+                        <td>Protótipo Interativo</td>
+                        <td>Figma</td>
+                        <td><a href="https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=pMYLSZPil1btUqum-1">https://www.figma.com/file/UoB0D9LF0RQa7rtbaMWVqZ/Mockup-Telas-(Copy)?type=design&node-id=2001%3A105&mode=design&t=pMYLSZPil1btUqum-1</a></td>
+                    </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section id="ti_gestao_projeto">
+              <h4>Gestão do Projeto</h4>
+              <p>Divisão de papéis no grupo e apresentação da estrutura da ferramenta de controle de tarefas (Kanban).</p>
+              <p>Scrum Master: Matheus Gaston Viana Silveira</p>
+              <p>Product Owner: Luiz Eduardo Oliveira Faria</p>
+              <p>Desenvolvedores: Arthur Almeida Scalioni Salles, Arthur Luiz Alves Soares, Guilherme Henrique Costa Alves, Lucas de Souza Pereira</p>
+              <p>Responsável pela documentação: Arthur Luiz Alves Soares</p>
+              <p>O controele do Kanban está sendo realizado pelo <a href="https://trello.com/b/dxPJqBZE/finance">Trello</a>, sendo cada um responsável por gerir e movimentar suas issues.</p>
+            </section>
+
+            <section id="ti_controle_versao">
+              <h4>Controle de Versão</h4>
+              <p>Estrutura do fluxo de trabalho no ambiente do GitHub.
+              <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseVersao">Info</button>
+              </p>
+              <div class="alert alert-warning collapse" role="alert" id="collapseVersao">
+                <p>Discuta como a configuração do projeto foi feita na ferramenta de versionamento (GitHub). Exponha como a gerência de tags, merges, commits e branchs é realizada. Discuta como a gerência de issues foi realizada.<br>
+                  <img class="img-fluid" src="assets/images/exemplo-workflow.png" alt="">
+                </p>
+              </div>
+              <p>Versão 1.1</p>
+            </section>
+          </section>
+          <hr class="divider">
+
+          <!-- Funcionalidades ==================== -->
+          <section id="ti_solucao">
+            <h2>Solução</h2>
+            <p class="lead">Esta seção apresenta todos os detalhes da solução criada no projeto.
+              <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseSolucao">Info</button>
+            </p>
+            <div class="alert alert-warning collapse" role="alert" id="collapseSolucao">
+              <p>Apresente cada uma das funcionalidades que a aplicação fornece tanto para os usuários quanto aos administradores da solução.</p>
+              <p>Inclua, para cada funcionalidade, itens como: (1) titulos e descrição da funcionalidade; (2) Estrutura de dados associada; (3) o detalhe sobre as instruções de acesso e uso.</p>
+            </div>
+
+            <section id="ti_video">
+              <h4>Video do Projeto</h4>
+              <p>O vídeo a seguir traz uma apresentação do problema que a equipe está tratando e a proposta de solução.
+                <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseVideo">Info</button>
+              </p>
+              <div class="alert alert-warning collapse" role="alert" id="collapseVideo">
+                <p>O video de apresentação é voltado para que o público externo possa conhecer a solução. O formato é livre, sendo importante que seja apresentado o problema e a solução numa linguagem descomplicada e direta.</p>
+                <p>Utilize o recurso de compartilhamento via embed e inclua o vídeo logo abaixo.</p>
+              </div>
+              <p><a href="https://youtu.be/srzICNWc6KI">https://youtu.be/srzICNWc6KI</a></p>
+            </section>
+
+            <section id="ti_funcionalidades">
+              <h4>Funcionalidades</h4>
+              <p>Esta seção apresenta as funcionalidades da solução.
+              <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseFuncionalidades">Info</button>
+              </p>
+              <div class="alert alert-warning collapse" role="alert" id="collapseFuncionalidades">
+                <p>Apresente cada uma das funcionalidades que a aplicação fornece tanto para os usuários quanto aos administradores da solução.</p>
+                <p>Inclua, para cada funcionalidade, itens como: (1) titulos e descrição da funcionalidade; (2) Estrutura de dados associada; (3) o detalhe sobre as instruções de acesso e uso.</p>
+              </div>
+              <section>
+                <h5>Funcionalidade 1 - Login</h5>
+                <p>Permite o cadstros de usuários</p>
+                <ul class="list-unstyled">
+                  <li><strong>Cadastros:</strong><a href="#ti_ed_cadastros"> Login</a></li>
+                  <li><strong>Instruções de acesso: </strong><ul>
+                    <li>Abra o site e efetue o cadastro</li>
+                    <li>Caso já possua cadastros, insira os dados de login </li>
+                    <li>Em seguida, clique em login</li>
+                  </ul></li>
+                </ul>
+                <p class="text-center"><img class="img-fluid" src="assets/images/tela_de_login.png" alt="Tela Cadastro de Usuários"></p>
+              </section>
+            <section>
+              <h5>Funcionalidade 2 - Visão Geral</h5>
+              <p>Permite a visualização da Visão Geral</p>
+              <ul class="list-unstyled">
+                <li><strong>Instruções de acesso </strong><ul>
+                  <li>Abra o site e efetue o Login cadastro</li>
+                  <li>Clique em Visão Geral</li>
+                </ul></li>
+              </ul>
+              <p class="text-center"><img class="img-fluid" src="assets/images/visao_geral.png" alt="Tela Visão Geral"></p>
+            </section>
+          </section>
+          <h5>Funcionalidade 3 - Estatísticas de Gastos</h5>
+              <p>Permite a visualização e controle das Estatísticas de Gastos</p>
+              <ul class="list-unstyled">
+                <li><strong>Instruções de acesso </strong><ul>
+                  <li>Abra o site e efetue o Login cadastro</li>
+                  <li>Clique em Visão Geral</li>
+                  <li>Navegue até Estatísticas de Gastos</li>
+                </ul></li>
+              </ul>
+              <p class="text-center"><img class="img-fluid" src="assets/images/estatísticas de gastos.png" alt="Estatísticas de Gastos"></p>
+            </section>
+        </section>
+        <h5>Funcionalidade 4 - Cartões e Contas</h5>
+            <p>Permite a visualização e controle dos Cartões e Contas</p>
+            <ul class="list-unstyled">
+              <li><strong>Instruções de acesso </strong><ul>
+                <li>Abra o site e efetue o Login cadastro</li>
+                <li>Clique em Visão Geral</li>
+                <li>Navegue até Cartões e Contas</li>
+              </ul></li>
+            </ul>
+            <p class="text-center"><img class="img-fluid" src="assets/images/cartoes_contas.png" alt="Cartões e Contas"></p>
+          </section>
+      </section>
+      <h5>Funcionalidade 5 - Metas</h5>
+          <p>Permite a visualização e controle das Metas</p>
+          <ul class="list-unstyled">
+            <li><strong>Instruções de acesso </strong><ul>
+              <li>Abra o site e efetue o Login cadastro</li>
+              <li>Clique em Visão Geral</li>
+              <li>Navegue até Metas</li>
+            </ul></li>
+          </ul>
+          <p class="text-center"><img class="img-fluid" src="assets/images/Metas.png" alt="Cartões e Contas"></p>
+        </section>
+      </section>
+
+  </section>
+  <h5>Funcionalidade 6 - Cadastro de Usuários</h5>
+      <p>Permite o cadastro de usuários</p>
+      <ul class="list-unstyled">
+        <li><strong>Instruções de acesso </strong><ul>
+          <li>Abra o site e clique em "Não tem cadastro? Cadastre-se aqui"</li>
+          <li>Preencha o formulário com os dados e salve a operação</li>
+          <li>Faça o login</li>
+        </ul></li>
+      </ul>
+      <p class="text-center"><img class="img-fluid" src="assets/images/cadastro_usuario.png" alt="Cartões e Contas"></p>
+    </section>
+  </section>
+
+</section>
+<h5>Funcionalidade 7 - Cadastro de Cartões</h5>
+    <p>Permite o cadastro de cartões do usuário</p>
+    <ul class="list-unstyled">
+      <li><strong>Instruções de acesso </strong><ul>
+        <li>Abra o site e navegue até Cartões e Contas"</li>
+        <li>Clique em adicionar na sessão de Cartão</li>
+        <li>Preencha o formulário</li>
+      </ul></li>
+    </ul>
+    <p class="text-center"><img class="img-fluid" src="assets/images/cadastro_cartoes.png" alt="Cartões e Contas"></p>
+  </section>
+</section>
+
+</section>
+<h5>Funcionalidade 8 - Cadastro de Entradas e Saídas</h5>
+    <p>Permite o cadastro de entradas e saídas</p>
+    <ul class="list-unstyled">
+      <li><strong>Instruções de acesso </strong><ul>
+        <li>Abra o site e navegue até Cartões e Contas"</li>
+        <li>Clique em Entradas/Saídas na sessão de Cartões</li>
+        <li>Preencha o formulário</li>
+      </ul></li>
+    </ul>
+    <p class="text-center"><img class="img-fluid" src="assets/images/entradas_saidas.png" alt="entradas_saidas"></p>
+  </section>
+</section>
+
+</section>
+<h5>Funcionalidade 9 - Cadastro de Contas</h5>
+    <p>Permite o cadastro de cartões do usuário</p>
+    <ul class="list-unstyled">
+      <li><strong>Instruções de acesso </strong><ul>
+        <li>Abra o site e navegue até Cartões e Contas"</li>
+        <li>Clique em adicionar na sessão de Contas</li>
+        <li>Preencha o formulário</li>
+      </ul></li>
+    </ul>
+    <p class="text-center"><img class="img-fluid" src="assets/images/cadastro_contas.png" alt="Cartões e Contas"></p>
+  </section>
+</section>
+</section>
+<h5>Funcionalidade 9 - Cadastro de Metas</h5>
+    <p>Permite o cadastro de metas</p>
+    <ul class="list-unstyled">
+      <li><strong>Instruções de acesso </strong><ul>
+        <li>Abra o site e navegue até Metas"</li>
+        <li>Clique em adicionar na sessão de Metas</li>
+        <li>Preencha o formulário</li>
+      </ul></li>
+    </ul>
+    <p class="text-center"><img class="img-fluid" src="assets/images/cadastro_metas.png" alt="Metas"></p>
+  </section>
+</section>
+    
+
+            <!-- Estruturas de dados =============== -->
+            <section id="ti_estruturas_dados">
+              <h4>Estruturas de Dados</h4>
+              <p>Descrição das estruturas de dados utilizadas na solução com exemplos no formato JSON.
+                <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseEstruturas">Info</button>
+              </p>
+              <div class="alert alert-warning collapse" role="alert" id="collapseEstruturas">
+                <p>Apresente as estruturas de dados utilizadas na solução tanto para dados utilizados na essência da aplicação quanto outras estruturas que foram criadas para algum tipo de configuração</p>
+                <p>Nomeie a estrutura, coloque uma descrição sucinta e apresente um exemplo em formato JSON.</p>
+              </div>
+
+              <section>
+                <h5>Estrutura de Dados - Usuários</h5>
+                <p>Usuários do Sistema</p>
+                <pre>
+                  {
+                    "usuarios": [
+                      {
+                        "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+                        "login": "admin",
+                        "senha": "123",
+                        "nome": "Administrador do Sistema",
+                        "email": "admin@abc.com"
+                      },
+                </pre>
+              </section>
+
+              <section>
+                <h5>Estrutura de Dados - Contas</h5>
+                <p>Contas do Sistema</p>
+                <pre>
+                  {
+                    "contas": [
+                      {
+                        "nome": "Conta de Luz",
+                        "valor": "R$ 200,90",
+                        "vencimento": "14/04/2022",
+                        "status": "Pendente"
+                      }
+                  }
+                </pre>
+              </section>
+
+            
+            <section>
+              <h5>Estrutura de Dados - Cartões</h5>
+              <p>Cartões do Usuários</p>
+              <pre>
+                "cartoes": [
+                {
+                  "id": "1",
+                  "bandeira": "Visa",
+                  "final": "4444",
+                  "titular": "Micaela Davila",
+                  "validade": "01/27"
+                },
+              </pre>
+            </section>
+
+            <section>
+              <h5>Estrutura de Dados - Transações</h5>
+              <p>Transações do Usuários</p>
+              <pre>
+                "transacoes": [
+                  {
+                    "id": "1",
+                    "nome": "Pix Lucas",
+                    "valor": "100.00",
+                    "data": "20/06/2024",
+                    "tipo": "Entrada"
+                  },
+              </pre>
+            </section>
+          
+          
+
+            <!-- Módulos e APIs ================= -->
+            <section id="ti_modulos_apis">
+              <h4>Módulos e APIs</h4>
+              <p>Esta seção apresenta os módulos e APIs utilizados na solução.
+                <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseModulos">Info</button>
+              </p>
+              <div class="alert alert-warning collapse" role="alert" id="collapseModulos">
+                <p>Apresente os módulos e APIs utilizados no desenvolvimento da solução. Inclua itens como: (1) Frameworks, bibliotecas, módulos, etc. utilizados no desenvolvimento da solução; (2) APIs utilizadas para acesso a dados, serviços, etc.</p>
+              </div>
+
+              <section>
+                <h5>Fonts:</h5>
+                <ul>
+                  <li>Icons Font Face - <a target="_blank" href="https://fontawesome.com/">https://fontawesome.com/</li>
+                </ul>
+              </section>
+
+              <section>
+                <h5>Scripts:</h5>
+                <ul>
+                  <li>jQuery - <a target="_blank" href="http://www.jquery.com/">http://www.jquery.com/</a></li>
+                </ul>
+              </section>
+
+              <section>
+                <h5>Biblioteca:</h5>
+                <ul>
+                  <li>Chats JS - <a target="_blank" href="https://www.chartjs.org/">https://www.chartjs.org/</a></li>
+                </ul>
+              </section>
+            </section>
+
+          </section>
+          <hr class="divider">
+
+          <!-- FAQ ============================ -->
+          <section id="ti_faq">
+            <h2>FAQ</h2>
+            <p class="lead">Perguntas e respostas comuns associadas ao projeto.
+              <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseFAQ">Info</button>
+            </p>
+            <div class="alert alert-warning collapse" role="alert" id="collapseFAQ">
+              <p>Apresente uma lista de perguntas e respostas comuns associadas ao projeto. Inclua perguntas como: (1) detalhes de acesso e uso do projeto; (2) informações sobre a instalação e configuração da aplicação; (3) questões sobre a manutenção da aplicação; (4) detalhes sobre a integração da aplicação com outros sistemas; (5) questões sobre a segurança da aplicação.</p>
+            </div>
+
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="accordion accordion-alterate arrow-right" id="popularTopics">
+                  <div class="card">
+                    <div class="card-header" id="heading1">
+                      <h5 class="mb-0"> <a href="#" class="collapsed" data-toggle="collapse" data-target="#collapse1"
+                          aria-expanded="false" aria-controls="collapse1">Como cadastrar meus cartões?</a> </h5>
+                    </div>
+                    <div id="collapse1" class="collapse" aria-labelledby="heading1" data-parent="#popularTopics">
+                      <div class="card-body"> Navegue até a tela de Visão Geral, na barra de navegação superior clique em Cartões e Contas, clique em adicionar, preencha o formulário com os dados do cartão e salve a operação. </div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header" id="heading2">
+                      <h5 class="mb-0"> <a href="#" class="collapsed" data-toggle="collapse" data-target="#collapse2"
+                          aria-expanded="false" aria-controls="collapse2">Como cadastrar minhas metas?</a> </h5>
+                    </div>
+                    <div id="collapse2" class="collapse" aria-labelledby="heading2" data-parent="#popularTopics">
+                      <div class="card-body">Navegue até a tela de Visão Geral, na barra de navegação superior clique em Metas, clique em adicionar, preencha o formulário com os dados das metas e salve a operação.  </div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header" id="heading3">
+                      <h5 class="mb-0"> <a href="#" class="collapsed" data-toggle="collapse" data-target="#collapse3"
+                          aria-expanded="false" aria-controls="collapse3">Porque ter controle e organização das minhas finanças é importante?</a> </h5>
+                    </div>
+                    <div id="collapse3" class="collapse" aria-labelledby="heading3" data-parent="#popularTopics">
+                      <div class="card-body"> Para ter controle e organização das suas finanças é essencial para garantir segurança, alcançar objetivos, reduzir estresse, melhorar a qualidade de vida e ser mais eficiente no uso do seu dinheiro. </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </section>
+          <hr class="divider">
+
+          <!-- Referências Bibliográficas ================= -->
+          <section id="ti_referencias">
+            <h2>Referências Bibliográficas</h2>
+            <p class="lead">Esta seção apresenta as referências bibliográficas utilizadas no projeto.
+              <button type="button" class="btn btn-light btn-sm float-right" data-toggle="collapse" href="#collapseReferencias">Info</button></p>
+            <div class="alert alert-warning collapse" role="alert" id="collapseReferencias">
+              <p>Apresente as referências bibliográficas utilizadas no projeto. Inclua itens como: (1) livros, artigos, tutoriais, etc. utilizados no desenvolvimento da solução; (2) links para sites, blogs, etc. utilizados no desenvolvimento da solução.</p>
+            </div>
+            <a href="https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2022-03/quase-78-da-populacao-esta-endividada-no-brasil">https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2022-03/quase-78-da-populacao-esta-endividada-no-brasil</a>
+            <a href="https://www.spcbrasil.org.br/uploads/st_imprensa/release_pesquisa_educacao_financeira_vf.pdf
+            https://www.infomoney.com.br/minhas-financas/quase-7-em-cada-10-brasileiros-nao-tem-reserva-financeira-aponta-datafolha/#:~:text=É%20o%20que%20revela%20pesquisa,por%20mais%20de%20um%20ano.">https://www.spcbrasil.org.br/uploads/st_imprensa/release_pesquisa_educacao_financeira_vf.pdf
+            https://www.infomoney.com.br/minhas-financas/quase-7-em-cada-10-brasileiros-nao-tem-reserva-financeira-aponta-datafolha/#:~:text=É%20o%20que%20revela%20pesquisa,por%20mais%20de%20um%20ano.</a>
+            <a href="https://www.infomoney.com.br/minhas-financas/quase-7-em-cada-10-brasileiros-nao-tem-reserva-financeira-aponta-datafolha/#:~:text=É%20o%20que%20revela%20pesquisa,por%20mais%20de%20um%20ano">https://www.infomoney.com.br/minhas-financas/quase-7-em-cada-10-brasileiros-nao-tem-reserva-financeira-aponta-datafolha/#:~:text=É%20o%20que%20revela%20pesquisa,por%20mais%20de%20um%20ano</a>
+          </section>
+
+        </div>
+      </div>
+    <!-- Content end -->
+    </main>
+
+    <!-- Footer
+  ============================ -->
+    <footer id="footer" class="section bg-dark footer-text-light">
+      <div class="container">
+        <p class="text-center"><strong>Trabalho Interdisciplinar - ICEI PUC Minas</strong><br>Modelo adaptado de <a
+            href="http://www.harnishdesign.net/idocs-one-page-documentation-html-template/">iDocs</a>  - Design &amp; Develop by <a class="btn-link" target="_blank"
+            href="http://www.harnishdesign.net/">HarnishDesign</a></p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Document Wrapper end -->
+  </div>
+
+  <!-- Back To Top -->
+  <a id="back-to-top" data-toggle="tooltip" title="Topo" href="javascript:void(0)"><i
+        class="fa fa-chevron-up"></i></a>
+
+  <!-- JavaScript ============================ -->
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- Highlight JS -->
+  <script src="assets/vendor/highlight.js/highlight.min.js"></script>
+  <!-- Easing -->
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <!-- Magnific Popup -->
+  <script src="assets/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+  <!-- Custom Script -->
+  <script src="assets/js/theme.js"></script>
+</body>
+
+</html>
